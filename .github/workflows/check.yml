@@ -1,0 +1,33 @@
+name: hourly-check
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: check
+  cancel-in-progress: false
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - name: sing-box
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download -R SagerNet/sing-box --pattern "sing-box-*-linux-amd64.tar.gz" -D /tmp/sb
+          tar -xzf /tmp/sb/*.tar.gz -C /tmp/sb
+          cp $(find /tmp/sb -type f -name sing-box | head -1) /usr/local/bin/sing-box
+          sing-box version | head -1
+      - name: Test public lists
+        run: python3 -u check.py sing-box
+      - name: Publish
+        run: |
+          git config user.name "myvpn-bot"
+          git config user.email "myvpn-bot@users.noreply.github.com"
+          git add alive.txt alive-top100.txt alive-base64.txt stats.json
+          git commit -qm "alive: $(python3 -c 'import json;s=json.load(open("stats.json"));print(s["alive"],"of",s["tested"],"·",s["checked_at"])')" || exit 0
+          git push
