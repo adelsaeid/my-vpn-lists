@@ -3,7 +3,7 @@
   "openray-ir": {
    "links": 100,
    "usable": 95,
-   "alive": 47
+   "alive": 25
   },
   "openray-mci": {
    "links": 100,
@@ -18,9 +18,9 @@
    "usable": 0
   },
   "au1rxx": {
-   "links": 1923,
-   "usable": 560,
-   "alive": 491
+   "links": 1921,
+   "usable": 547,
+   "alive": 367
   },
   "proxycollector": {
    "links": 917,
@@ -28,18 +28,18 @@
   },
   "mahsa-mci": {
    "links": 30,
-   "usable": 12,
-   "alive": 9
+   "usable": 10,
+   "alive": 2
   },
   "mahsa-mtn": {
    "links": 30,
-   "usable": 8,
-   "alive": 6
+   "usable": 9,
+   "alive": 2
   },
   "openray-hy2": {
-   "links": 286,
-   "usable": 58,
-   "alive": 34
+   "links": 306,
+   "usable": 64,
+   "alive": 32
   },
   "10ium-fast": {
    "links": 839,
@@ -47,23 +47,23 @@
    "alive": 1
   },
   "barry-1": {
-   "links": 488,
-   "usable": 242,
-   "alive": 42
+   "links": 490,
+   "usable": 234,
+   "alive": 20
   },
   "matin": {
    "links": 3978,
    "usable": 600,
-   "alive": 28
+   "alive": 34
   },
   "openproxylist": {
    "links": 150,
-   "usable": 81,
-   "alive": 63
+   "usable": 76,
+   "alive": 62
   }
  },
- "checked_at": "2026-12-16 22:42 UTC",
- "tested": 2558,
- "alive": 721,
- "seconds": 231
+ "checked_at": "2026-12-17 03:20 UTC",
+ "tested": 2537,
+ "alive": 545,
+ "seconds": 243
 }
