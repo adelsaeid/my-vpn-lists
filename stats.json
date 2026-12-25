@@ -2,8 +2,8 @@
  "sources": {
   "openray-ir": {
    "links": 100,
-   "usable": 95,
-   "alive": 50
+   "usable": 94,
+   "alive": 54
   },
   "openray-mci": {
    "links": 100,
@@ -18,9 +18,9 @@
    "usable": 0
   },
   "au1rxx": {
-   "links": 1992,
+   "links": 1994,
    "usable": 600,
-   "alive": 580
+   "alive": 575
   },
   "proxycollector": {
    "links": 917,
@@ -28,42 +28,34 @@
   },
   "mahsa-mci": {
    "links": 30,
-   "usable": 16,
-   "alive": 15
+   "usable": 24,
+   "alive": 22
   },
   "mahsa-mtn": {
-   "links": 30,
-   "usable": 16,
-   "alive": 15
+   "error": "HTTP Error 503: Backend.max_conn reached"
   },
   "openray-hy2": {
-   "links": 315,
-   "usable": 68,
-   "alive": 25
+   "error": "HTTP Error 503: Backend.max_conn reached"
   },
   "10ium-fast": {
-   "links": 839,
-   "usable": 303,
-   "alive": 2
+   "error": "HTTP Error 503: Backend.max_conn reached"
   },
   "barry-1": {
-   "links": 489,
-   "usable": 257,
-   "alive": 48
+   "links": 483,
+   "usable": 249,
+   "alive": 66
   },
   "matin": {
-   "links": 3972,
-   "usable": 600,
-   "alive": 73
+   "error": "HTTP Error 503: Backend.max_conn reached"
   },
   "openproxylist": {
    "links": 150,
-   "usable": 123,
-   "alive": 116
+   "usable": 131,
+   "alive": 99
   }
  },
- "checked_at": "2026-12-25 06:09 UTC",
- "tested": 2678,
- "alive": 924,
- "seconds": 227
+ "checked_at": "2026-12-25 13:54 UTC",
+ "tested": 1698,
+ "alive": 816,
+ "seconds": 142
 }
