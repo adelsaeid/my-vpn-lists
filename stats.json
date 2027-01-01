@@ -3,7 +3,7 @@
   "openray-ir": {
    "links": 100,
    "usable": 95,
-   "alive": 54
+   "alive": 49
   },
   "openray-mci": {
    "links": 100,
@@ -20,7 +20,7 @@
   "au1rxx": {
    "links": 1995,
    "usable": 600,
-   "alive": 547
+   "alive": 543
   },
   "proxycollector": {
    "links": 917,
@@ -28,18 +28,18 @@
   },
   "mahsa-mci": {
    "links": 30,
-   "usable": 23,
-   "alive": 19
+   "usable": 19,
+   "alive": 16
   },
   "mahsa-mtn": {
    "links": 30,
-   "usable": 14,
-   "alive": 12
+   "usable": 10,
+   "alive": 7
   },
   "openray-hy2": {
-   "links": 300,
-   "usable": 86,
-   "alive": 49
+   "links": 304,
+   "usable": 90,
+   "alive": 50
   },
   "10ium-fast": {
    "links": 839,
@@ -47,21 +47,23 @@
    "alive": 2
   },
   "barry-1": {
-   "links": 486,
-   "usable": 263,
-   "alive": 52
+   "links": 488,
+   "usable": 273,
+   "alive": 51
   },
   "matin": {
-   "links": 3951,
+   "links": 3956,
    "usable": 600,
-   "alive": 173
+   "alive": 148
   },
   "openproxylist": {
-   "error": "HTTP Error 522: <none>"
+   "links": 150,
+   "usable": 126,
+   "alive": 94
   }
  },
- "checked_at": "2027-01-01 00:45 UTC",
- "tested": 2584,
- "alive": 908,
- "seconds": 252
+ "checked_at": "2027-01-01 08:29 UTC",
+ "tested": 2716,
+ "alive": 960,
+ "seconds": 264
 }
